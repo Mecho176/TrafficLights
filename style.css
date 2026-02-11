@@ -1,0 +1,97 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.simulation-wrapper {
+    text-align: center;
+}
+
+/* The Intersection Box */
+.intersection {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    background-color: #333; /* Dark Gray Road */
+    margin: 20px auto;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Grass Corners */
+.grass {
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    background-color: #4CAF50;
+    z-index: 10;
+}
+.top-left { top: 0; left: 0; }
+.top-right { top: 0; right: 0; }
+.bottom-left { bottom: 0; left: 0; }
+.bottom-right { bottom: 0; right: 0; }
+
+/* Traffic Lights */
+.traffic-light {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #ff1744; /* Default Red */
+    border: 2px solid white;
+    z-index: 20;
+    transition: background-color 0.3s;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Positioning Lights */
+/* Vertical (North/South) center is roughly 190px */
+.vertical { left: 188px; } 
+#light-n { top: 10px; }
+#light-s { bottom: 10px; }
+
+/* Horizontal (East/West) center is roughly 190px */
+.horizontal { top: 188px; } 
+#light-e { right: 10px; }
+#light-w { left: 10px; }
+
+/* Light Colors */
+.green-light { background-color: #00e676; box-shadow: 0 0 15px #00e676; }
+.red-light { background-color: #ff1744; box-shadow: 0 0 15px #ff1744; }
+
+/* Cars */
+.car {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #ff9800; /* Orange */
+    border-radius: 4px;
+    z-index: 15;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    transition: all 0.5s linear; /* Smooth movement */
+}
+
+/* Log Box */
+#status-log {
+    width: 400px;
+    height: 100px;
+    background: white;
+    overflow-y: scroll;
+    text-align: left;
+    padding: 10px;
+    margin: 0 auto;
+    font-family: monospace;
+    border: 1px solid #ccc;
+    font-size: 12px;
+}

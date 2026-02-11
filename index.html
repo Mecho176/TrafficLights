@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Simulation (JS Threads)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="simulation-wrapper">
+        <h2>Traffic Synchronization</h2>
+        <p>Cars (Threads) wait for Traffic Lights (Shared Resource)</p>
+        
+        <div class="intersection">
+            <div class="grass top-left"></div>
+            <div class="grass top-right"></div>
+            <div class="grass bottom-left"></div>
+            <div class="grass bottom-right"></div>
+
+            <div id="light-n" class="traffic-light vertical"></div>
+            <div id="light-s" class="traffic-light vertical"></div>
+            <div id="light-e" class="traffic-light horizontal"></div>
+            <div id="light-w" class="traffic-light horizontal"></div>
+
+            </div>
+
+        <div id="status-log"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
